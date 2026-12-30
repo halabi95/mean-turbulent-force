@@ -8,6 +8,7 @@ abstract: >-
   discrete operators of the solver; the scripts for the targets, models, flow solutions, figures and tables; the
   results as tables; and the derived fields.
 version: 1.0.0
+doi: 10.5281/zenodo.25799963
 license: GPL-3.0-or-later
 repository-code: "https://github.com/halabi95/mean-turbulent-force"
 authors:

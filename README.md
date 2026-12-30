@@ -5,6 +5,8 @@ Code and data for
 > H. El Halabi and Y. Takahashi, *Which part of the mean turbulent force drives the mean flow? Consequences for
 > data-driven Reynolds-force closures*, manuscript in preparation (2026).
 
+The code and data are archived at Zenodo: [doi:10.5281/zenodo.25799963](https://doi.org/10.5281/zenodo.25799963).
+
 Data-driven closures are often trained on the force **t\*** that corrects a mean-flow equation. The gradient part of such a
 force is absorbed by the pressure and cannot change the velocity. This repository contains
 
