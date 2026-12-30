@@ -2,18 +2,29 @@ cff-version: 1.2.0
 message: "If you use this code or these data, please cite the paper and this archive."
 type: software
 title: "Which part of the mean turbulent force drives the mean flow? Code and data"
+abstract: >-
+  Code and data for a study of data-driven Reynolds-force closures on five periodic hills and in a square duct:
+  projectRFV, an OpenFOAM utility that splits a force field into a gradient and a divergence-free part with the
+  discrete operators of the solver; the scripts for the targets, models, flow solutions, figures and tables; the
+  results as tables; and the derived fields.
 version: 1.0.0
 license: GPL-3.0-or-later
+repository-code: "https://github.com/halabi95/mean-turbulent-force"
 authors:
   - family-names: El Halabi
     given-names: Hamze
     orcid: "https://orcid.org/0009-0005-3130-946X"
-    affiliation: "Division of Mechanical and Space Engineering, Hokkaido University"
-keywords: [turbulence modeling, data-driven closures, Reynolds force vector, Helmholtz-Hodge decomposition, OpenFOAM, periodic hills]
-# After the archive on Zenodo exists, add:
-# doi: 10.5281/zenodo.XXXXXXX
+    affiliation: "Graduate School of Engineering, Hokkaido University"
+keywords:
+  - turbulence modeling
+  - data-driven closures
+  - Reynolds force vector
+  - Helmholtz-Hodge decomposition
+  - OpenFOAM
+  - periodic hills
 preferred-citation:
   type: article
+  status: in-preparation
   title: "Which part of the mean turbulent force drives the mean flow? Consequences for data-driven Reynolds-force closures"
   authors:
     - family-names: El Halabi
@@ -21,6 +32,5 @@ preferred-citation:
       orcid: "https://orcid.org/0009-0005-3130-946X"
     - family-names: Takahashi
       given-names: Yusuke
-  journal: "Physics of Fluids"
-  year: 2027
-  notes: "submitted"
+      orcid: "https://orcid.org/0000-0002-6272-5758"
+  year: 2026

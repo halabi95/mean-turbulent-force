@@ -3,7 +3,7 @@
 Code and data for
 
 > H. El Halabi and Y. Takahashi, *Which part of the mean turbulent force drives the mean flow? Consequences for
-> data-driven Reynolds-force closures*, submitted to Physics of Fluids (2027).
+> data-driven Reynolds-force closures*, manuscript in preparation (2026).
 
 Data-driven closures are often trained on the force **t\*** that corrects a mean-flow equation. The gradient part of such a
 force is absorbed by the pressure and cannot change the velocity. This repository contains
@@ -145,5 +145,6 @@ function compiled with `-O2`, the conda-forge build gives the values of the pape
   ([doi:10.2139/ssrn.7272341](https://doi.org/10.2139/ssrn.7272341)). The wall distance in the feature q9 has been corrected
   since then and all models were trained again, so the scores differ from those given there.
 
-Code and data are distributed under the [GNU General Public License, version 3 or later](LICENSE). To cite them, see
-[`CITATION.cff`](CITATION.cff).
+Code and data are distributed under the [GNU General Public License, version 3 or later](LICENSE). The files in
+`figures/` are the figures of the paper and are not covered by this licence; `scripts/figures.py` draws them again. To cite the
+code and the data, see [`CITATION.cff`](CITATION.cff).
