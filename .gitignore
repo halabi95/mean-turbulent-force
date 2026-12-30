@@ -1,0 +1,8 @@
+# cases, runs and new results
+/work/
+# compiled utility
+utilities/*/Make/linux*
+utilities/*/lnInclude
+__pycache__/
+*.pyc
+.DS_Store

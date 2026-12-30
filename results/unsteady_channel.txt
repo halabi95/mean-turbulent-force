@@ -1,0 +1,6 @@
+grid 192 x 32, Re = 200, 5000 steps to t = 10; about 95% of the force is a gradient
+largest velocity difference over all time steps, relative to the velocity with f:
+  w,   phi = 0 at the outlet:        4.6e-16
+  w_N, no flux through the outlet:   2.0e-01
+pressure with w against (pressure with f) - phi: 4.5e-14 of the largest pressure
+largest divergence of the velocity: 1.2e-14

@@ -1,0 +1,26 @@
+complexity,loss,equation
+1,0.019217573,0.016922709
+3,0.018058311,q1 * 0.118646085
+4,0.018058283,tanh(q1 * 0.11894076)
+5,0.017061323,(q1 * q6) + 0.040493697
+6,0.017044907,(q1 * tanh(q6)) - -0.04000564
+7,0.016703175,(q1 * q6) - (q5 * -0.08676876)
+8,0.016079526,(q1 - -0.25873822) * (q5 - tanh(q9))
+9,0.015095475,square(square(tanh(q9) - tanh(q5)) / q2)
+10,0.014865994,square(square(tanh(q5) - tanh(tanh(q9))) / q2)
+11,0.014684227,square(square(tanh(q5 * 1.072074) - tanh(q9)) / q2)
+12,0.0140808765,square(tanh(square(q9 - q5) / q2)) + (q6 * q1)
+13,0.0127072325,square(tanh(square(q5 - tanh(q9)) / q2)) + (q6 * q1)
+14,0.012508367,square(square(tanh(tanh(q5 - tanh(q9)))) / q2) + (q1 * q6)
+15,0.012342901,square(square(tanh(q9) - tanh(q5 * 1.0889033)) / q2) + (q6 * q1)
+16,0.011910734,square(square(q5 - tanh(q9)) / ((q5 + q5) * q2)) + (q6 * q1)
+18,0.011868856,(q1 * q6) + (square((square(tanh(tanh(q9)) - tanh(q5)) * 1.167984) / q2) + 0.020875245)
+19,0.01175042,square(square(tanh(q5) - tanh(tanh(tanh(q9)))) / (q2 * 0.8887531)) + ((q1 * q6) + 0.015734805)
+20,0.011534399,square(square(tanh(q9) - q5) / (q2 * (q5 + q5))) + (q6 * ((0.20325497 * q9) + q1))
+22,0.011525944,square(square(tanh(q9) - q5) / (q2 * (q5 + q5))) + (q6 * ((0.20325497 * q9) + (q1 - 0.006626519)))
+23,0.011456609,(square(square(tanh(q9) - q5) / (q2 * (q5 + q5))) + (q6 * (square(q4 * q9) + q1))) - -0.006136076
+24,0.011426671,((q1 + (q9 * 0.16584888)) * q6) + square(square(tanh(tanh(tanh(q9)) - q5)) / (q2 * ((q5 + 0.28869662) + q9)))
+25,0.011423322,((q1 + (q9 * 0.16584888)) * q6) + square(tanh(square(tanh(q5 - tanh(tanh(q9))))) / (q2 * ((0.28869662 + q9) + q5)))
+26,0.01140362,((q1 + (q9 * 0.18118672)) * q6) + square(square(tanh(q5) - tanh(tanh(tanh(q9)))) / (tanh(q5 + (q5 + q9)) * q2))
+27,0.011346794,((q1 + (q9 * square(q4))) * q6) + square(square(tanh(q5) - tanh(tanh(tanh(q9)))) / (tanh((q5 + q5) + q9) * q2))
+28,0.011339756,(q6 * (square(q4 * q9) + q1)) + square(square(tanh(q5) - tanh(tanh(tanh(q9)))) / (q2 * tanh(tanh(q5) + (q9 + q5))))

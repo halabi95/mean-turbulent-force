@@ -1,0 +1,14 @@
+# conda env create -f environment.yml && conda activate mean-turbulent-force
+name: mean-turbulent-force
+channels: [conda-forge]
+dependencies:
+  - python=3.11
+  - numpy=2.4
+  - scipy
+  - pandas
+  - scikit-learn=1.8.0      # the version of the paper: the trees depend on it slightly
+  - matplotlib-base>=3.9
+  - pip
+  - pip:
+      - pypardiso           # direct solver, recommended for second_solver.py
+      # - pysr==1.5.10      # only to repeat the symbolic regression
